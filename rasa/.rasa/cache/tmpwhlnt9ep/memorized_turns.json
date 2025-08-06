@@ -1,8 +1,0 @@
-{
-  "lookup": {
-    "eJyLrq6NBQAEOAGx": "action_listen",
-    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohNS8lvjgztzQnsSS1tjYWALUgHmg=": "utter_end_simulate",
-    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohNS8lvjgztzQnsSS1loBRpSUlqUXxKDoImBcLAAbHPUA=": "action_end_simulate",
-    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohNS8lvjgztzQnsSS1loBRpSUlqUXxKDooMg/KIcXAWABTjVxi": "action_listen"
-  }
-}

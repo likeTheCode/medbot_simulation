@@ -13,8 +13,8 @@ if __name__ == "__main__":
     index.update(build_index("data/personas", "personas"))
 
     # 写入 index.json 到 data 目录下
-    os.makedirs("app/static/data", exist_ok=True)
-    with open("app/static/data/index.json", "w", encoding="utf-8") as f:
+    os.makedirs("", exist_ok=True)
+    with open("static/data/index.json", "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=2)
 
     print("索引生成完成，保存在 data/index.json")
