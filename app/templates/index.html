@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8" />
+    <title>医患模拟对话系统</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/card-style.css') }}">
+</head>
+<body>
+<h1>医患模拟对话系统</h1>
+
+<section>
+    <h2>选择场景</h2>
+    <div id="scenario-cards" class="card-container"></div>
+    <div class="pagination" id="scenario-pagination"></div>
+</section>
+
+<section>
+    <h2>选择沟通角色</h2>
+    <div id="role-cards" class="card-container"></div>
+    <div class="pagination" id="role-pagination"></div>
+</section>
+
+<button id="start-btn">开始模拟</button>
+
+<section id="chat-section" style="display:none">
+    <h2>对话区</h2>
+    <div id="chat-box"></div>
+
+    <input type="text" id="user-input" placeholder="请输入..." />
+    <div class="button-row">
+        <button id="send-btn">发送</button>
+        <button id="btn-rollback">回退</button>
+        <button id="btn-report">生成报告</button>
+    </div>
+
+<h3>展示区 1（AI点评）</h3>
+<div id="assistant-box" class="display-box"></div>
+
+<h3>展示区 2（对话总结）</h3>
+<div id="summary-box" class="display-box"></div>
+
+<h3 id="report-title" style="display:none;">生成的报告</h3>
+<div id="report-box" class="display-box"></div>
+</section>
+
+
+<script type="module">
+    import { loadAllCardData } from "{{ url_for('static', filename='js/card-ui.js') }}";
+    import { initChatUI }    from "{{ url_for('static', filename='js/chat-ui.js') }}";
+
+    document.addEventListener("DOMContentLoaded", () => {
+        loadAllCardData();
+        initChatUI();
+    });
+</script>
+</body>
+</html>

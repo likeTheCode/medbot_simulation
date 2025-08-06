@@ -1,0 +1,18 @@
+version: "3.1"
+
+nlu:
+
+  - intent: end_simulate
+    examples: |
+      - 结束模拟
+      - 终止模拟
+      - 退出模拟
+      - 停止模拟
+
+  - intent: simulate_conversation
+    examples: |
+      - 去死吧
+      - 你是不是犯贱
+      - 有什么大病吧
+      - 操
+      - 傻逼，滚

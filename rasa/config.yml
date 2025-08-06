@@ -1,0 +1,40 @@
+# config.yml
+recipe: default.v1
+language: zh
+assistant_id: 20250722-141411-tempered-determinant
+
+# === NLU 部分：仅做中文意图识别，不识别实体 ===
+pipeline:
+  # 1. 中文分词（可选自定义词典）
+  - name: JiebaTokenizer
+    dictionary_path: null   # 如需要自定义词表，把 null 换成 "data/user_dict.txt"
+
+  # 2. 稀疏特征：词袋 + 子词
+  - name: CountVectorsFeaturizer
+    analyzer: word
+  - name: CountVectorsFeaturizer
+    analyzer: char_wb
+    min_ngram: 1
+    max_ngram: 4
+
+  # 3. 意图分类：关闭实体识别，训练更快
+  - name: DIETClassifier
+    epochs: 60              # 中文小数据 60 轮左右够用
+    entity_recognition: false
+    intent_classification: true
+    constrain_similarities: true
+
+  # 4. 兜底：置信度低于阈值时触发
+  - name: FallbackClassifier
+    threshold: 0.6
+    ambiguity_threshold: 0.1
+
+# === Core 部分：经典三件套 ===
+policies:
+  - name: RulePolicy
+  - name: MemoizationPolicy
+    max_history: 5
+  - name: TEDPolicy
+    max_history: 5
+    epochs: 100
+    constrain_similarities: true

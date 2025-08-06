@@ -1,0 +1,45 @@
+version: "3.1"
+intents:
+  - end_simulate
+  - simulate_conversation
+
+actions:
+  - action_llm_reply
+  - action_end_simulate
+  - action_generate_report
+  - action_rollback_last_turn
+
+slots:
+  scenario_id:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: custom
+  role_id:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: custom
+  guidance :
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: custom
+  analysis :
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: custom
+  report :
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: custom
+
+responses:
+  utter_end_simulate:
+    - text: "好的，模拟结束,正在为您生成报告"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: false

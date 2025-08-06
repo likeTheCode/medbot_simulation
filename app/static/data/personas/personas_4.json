@@ -1,0 +1,14 @@
+{
+  "id": "personas_4",
+  "identity": "家属",
+  "name": "张女士",
+  "age": 46,
+  "gender": "女",
+  "personality_traits": ["急躁", "防御性强"],
+  "background": {
+    "education": "中专",
+    "medical_knowledge": "低",
+    "household_income_level": "中等"
+  },
+  "notes": "言语冲，情绪强烈；经常打断医生表达，表达混乱但要求直接结论。"
+}

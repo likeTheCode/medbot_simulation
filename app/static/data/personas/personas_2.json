@@ -1,0 +1,14 @@
+{
+  "id": "personas_2",
+  "identity": "患者",
+  "name": "李阿姨",
+  "age": 62,
+  "gender": "女",
+  "personality_traits": ["多疑", "情绪敏感"],
+  "background": {
+    "education": "初中",
+    "medical_knowledge": "低",
+    "household_income_level": "中低收入"
+  },
+  "notes": "喜欢拉家常，常常中断医生；对“严重”二字反应强烈。"
+}

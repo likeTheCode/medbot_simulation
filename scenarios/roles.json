@@ -1,0 +1,9 @@
+{
+  "PATIENT01": {
+    "name": "张先生（30岁 男）",
+    "type": "患者",
+    "condition": "哮喘发作",
+    "emotion": "焦虑",
+    "style": "直接、烦躁"
+  }
+}

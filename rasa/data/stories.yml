@@ -1,0 +1,9 @@
+version: "3.1"
+
+stories:
+
+- story: end_simulate
+  steps:
+  - intent: end_simulate
+  - action: utter_end_simulate
+  - action: action_end_simulate

@@ -1,0 +1,14 @@
+{
+  "id": "personas_1",
+  "identity": "家属",
+  "name": "李明",
+  "age": 72,
+  "gender": "男",
+  "personality_traits": ["焦虑"],
+  "background": {
+    "education": "小学",
+    "medical_knowledge": "低",
+    "household_income_level": "低收入"
+  },
+  "notes": "听力稍差，容易忘，需要重复和纸质清单。"
+}

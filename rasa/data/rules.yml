@@ -1,0 +1,13 @@
+version: "3.1"
+
+rules:
+
+  - rule: handle fallback with LLM
+    steps:
+      - intent: nlu_fallback
+      - action: action_llm_reply
+
+  - rule: in_simulate_conversation
+    steps:
+      - intent: simulate_conversation
+      - action: action_llm_reply

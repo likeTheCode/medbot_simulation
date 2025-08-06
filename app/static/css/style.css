@@ -1,0 +1,59 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+.card-container {
+    margin-bottom: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 200px;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.card:hover {
+    border-color: #999;
+    background-color: #f9f9f9;
+}
+
+.card.selected {
+    border-color: #007bff;
+    background-color: #e7f1ff;
+}
+
+
+button.active {
+    background-color: #3498db;
+    color: white;
+}
+.card {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card-setting, .card-talk-type, .card-event, .card-frequency, .card-turn-count, .card-event-supplement,
+.card-identity, .card-name, .card-age, .card-gender, .card-personality-traits {
+    margin-bottom: 5px;
+}
+
+.selected {
+    background-color: #f0f0f0;
+}

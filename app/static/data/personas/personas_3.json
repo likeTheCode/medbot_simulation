@@ -1,0 +1,14 @@
+{
+  "id": "personas_3",
+  "identity": "患者",
+  "name": "王浩",
+  "age": 28,
+  "gender": "男",
+  "personality_traits": ["理性", "易质疑"],
+  "background": {
+    "education": "本科",
+    "medical_knowledge": "中等（经常自查）",
+    "household_income_level": "中等"
+  },
+  "notes": "倾向自行诊断并引用网络信息，常要求“明确说法”。"
+}

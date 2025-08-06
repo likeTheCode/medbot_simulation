@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    "scene_1.json",
+    "scene_2.json",
+    "scene_3.json",
+    "scene_4.json"
+  ],
+  "personas": [
+    "personas_1.json",
+    "personas_2.json",
+    "personas_3.json",
+    "personas_4.json"
+  ]
+}
